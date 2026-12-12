@@ -1,0 +1,24 @@
+{
+  "name": "nao-patchwork-staccato-pv",
+  "version": "1.0.0",
+  "private": true,
+  "description": "友利奈绪 × 拼凑的断音（ツギハギスタッカート）Remotion 1080p60 Narrative Kinetic Lyric PV",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "build": "tsc --noEmit",
+    "test": "vitest run",
+    "render": "remotion render src/index.ts NaoPatchworkPV out/友利奈绪_拼凑的断音_96猫_1080p60.mp4 --codec=h264 --crf=17 --pixel-format=yuv420p --audio-bitrate=320k --concurrency=4"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.286",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "^4.0.286"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.8.2",
+    "vitest": "^3.1.1"
+  }
+}

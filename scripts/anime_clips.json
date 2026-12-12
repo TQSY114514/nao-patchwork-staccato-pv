@@ -1,0 +1,80 @@
+[
+  { "id": "intro_1a", "ep": "SP_NCED1", "start": 56.0, "dur": 6.0 },
+  { "id": "intro_1c", "ep": "EP01", "start": 845.5, "dur": 3.5 },
+  { "id": "intro_1d", "ep": "SP_NCED1", "start": 18.5, "dur": 4.0 },
+
+  { "id": "v1a_card", "ep": "EP02", "start": 927.5, "dur": 8.0 },
+
+  { "id": "v1b_1", "ep": "EP02", "start": 1180.5, "dur": 3.5 },
+  { "id": "v1b_2", "ep": "EP02", "start": 1166.5, "dur": 3.0 },
+  { "id": "v1b_3", "ep": "EP02", "start": 1265.5, "dur": 3.0 },
+
+  { "id": "pc1_col1", "ep": "EP02", "start": 1012.5, "dur": 4.0 },
+  { "id": "pc1_col2", "ep": "EP05", "start": 1040.5, "dur": 4.0 },
+  { "id": "pc1_eye", "ep": "SP_NCOP", "start": 27.8, "dur": 3.8 },
+  { "id": "pc1_gal_l", "ep": "SP_NCED1", "start": 65.5, "dur": 4.2 },
+  { "id": "pc1_gal_c", "ep": "EP02", "start": 999.0, "dur": 4.0 },
+  { "id": "pc1_gal_r", "ep": "SP_NCED1", "start": 1.2, "dur": 4.2 },
+
+  { "id": "c1a_bg", "ep": "SP_NCOP", "start": 38.2, "dur": 6.2 },
+  { "id": "c1a_mem1", "ep": "EP01", "start": 663.5, "dur": 3.5 },
+  { "id": "c1a_mem2", "ep": "EP01", "start": 831.5, "dur": 3.5 },
+
+  { "id": "c1b_01", "ep": "EP01", "start": 621.5, "dur": 3.5 },
+  { "id": "c1b_02", "ep": "SP_NCOP", "start": 44.0, "dur": 3.5 },
+  { "id": "c1b_03", "ep": "EP05", "start": 1013.5, "dur": 3.5 },
+  { "id": "c1b_04", "ep": "EP02", "start": 1195.5, "dur": 3.5 },
+  { "id": "c1b_05", "ep": "SP_NCED1", "start": 31.5, "dur": 3.5 },
+  { "id": "c1b_06", "ep": "EP12", "start": 1069.5, "dur": 3.5 },
+  { "id": "c1b_hero", "ep": "EP07", "start": 1132.5, "dur": 7.0 },
+  { "id": "c1b_trip1", "ep": "EP07", "start": 1108.0, "dur": 3.5 },
+  { "id": "c1b_trip2", "ep": "SP_NCOP", "start": 58.2, "dur": 3.5 },
+  { "id": "c1b_trip3", "ep": "EP08", "start": 1167.5, "dur": 3.5 },
+  { "id": "c1b_strip1", "ep": "EP01", "start": 901.5, "dur": 4.5 },
+  { "id": "c1b_strip2", "ep": "EP01", "start": 929.5, "dur": 4.5 },
+  { "id": "c1b_strip3", "ep": "EP05", "start": 915.5, "dur": 4.5 },
+
+  { "id": "pc2_1", "ep": "EP02", "start": 943.5, "dur": 4.2 },
+  { "id": "pc2_2", "ep": "SP_NCED1", "start": 42.5, "dur": 4.0 },
+  { "id": "pc2_4", "ep": "EP02", "start": 1251.5, "dur": 4.0 },
+  { "id": "pc2_5", "ep": "EP07", "start": 1156.5, "dur": 4.8 },
+
+  { "id": "c2a_1", "ep": "EP07", "start": 1228.5, "dur": 6.0 },
+  { "id": "c2a_2", "ep": "EP07", "start": 1240.8, "dur": 4.5 },
+  { "id": "c2a_3", "ep": "EP07", "start": 1312.5, "dur": 4.8 },
+
+  { "id": "c2b_1", "ep": "EP07", "start": 1024.5, "dur": 4.8 },
+  { "id": "c2b_2", "ep": "EP11", "start": 649.5, "dur": 5.2 },
+  { "id": "c2b_3", "ep": "EP11", "start": 915.5, "dur": 3.0 },
+  { "id": "c2b_4", "ep": "EP11", "start": 1041.5, "dur": 3.5 },
+
+  { "id": "bridge_m1", "ep": "EP13", "start": 943.5, "dur": 8.2 },
+  { "id": "bridge_m2", "ep": "EP13", "start": 1027.5, "dur": 8.2 },
+  { "id": "bridge_m3", "ep": "EP13", "start": 1111.5, "dur": 8.2 },
+  { "id": "bridge_m4", "ep": "EP08", "start": 1265.0, "dur": 7.5 },
+  { "id": "bridge_bg1", "ep": "EP08", "start": 943.5, "dur": 8.5 },
+  { "id": "bridge_bg2", "ep": "EP13", "start": 747.5, "dur": 8.5 },
+
+  { "id": "climax_flash", "ep": "EP06", "start": 1265.5, "dur": 2.2 },
+  { "id": "climax_m1", "ep": "EP13", "start": 1153.5, "dur": 3.0 },
+  { "id": "climax_m2", "ep": "EP09", "start": 1070.0, "dur": 3.0 },
+  { "id": "climax_m3", "ep": "EP12", "start": 1055.5, "dur": 3.0 },
+  { "id": "climax_m4", "ep": "EP07", "start": 1144.5, "dur": 3.0 },
+  { "id": "climax_m5", "ep": "EP13", "start": 761.5, "dur": 2.8 },
+  { "id": "climax_m6", "ep": "EP10", "start": 1028.0, "dur": 2.8 },
+  { "id": "climax_m7", "ep": "EP09", "start": 972.0, "dur": 2.8 },
+  { "id": "climax_m8", "ep": "EP09", "start": 1000.0, "dur": 2.8 },
+  { "id": "climax_m9", "ep": "EP11", "start": 1000.0, "dur": 2.8 },
+  { "id": "climax_m10", "ep": "EP06", "start": 1280.0, "dur": 2.8 },
+  { "id": "climax_m11", "ep": "EP13", "start": 776.0, "dur": 2.8 },
+  { "id": "climax_m12", "ep": "EP13", "start": 860.0, "dur": 2.8 },
+
+  { "id": "unrav_1", "ep": "EP13", "start": 1223.5, "dur": 5.8 },
+  { "id": "unrav_2", "ep": "EP12", "start": 1041.5, "dur": 5.5 },
+  { "id": "unrav_3", "ep": "EP12", "start": 1111.5, "dur": 5.2 },
+  { "id": "unrav_4", "ep": "EP13", "start": 1363.5, "dur": 5.5 },
+
+  { "id": "outro_1", "ep": "EP13", "start": 1293.5, "dur": 6.6 },
+  { "id": "outro_2", "ep": "EP12", "start": 1125.5, "dur": 6.0 },
+  { "id": "outro_sky", "ep": "EP13", "start": 1419.5, "dur": 3.0 }
+]

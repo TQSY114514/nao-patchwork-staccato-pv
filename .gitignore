@@ -1,0 +1,26 @@
+# Dependencies & Remotion build outputs
+node_modules/
+build/
+out/
+.remotion/
+.DS_Store
+Thumbs.db
+**/__pycache__/
+*.pyc
+*.log
+
+# Third-party copyrighted media, vocals & raw transcripts (supply locally)
+*.mkv
+*.mp4
+*.mov
+*.avi
+*.mp3
+*.flac
+public/clips/
+public/audio/master_48k.wav
+scripts/whisper_raw.json
+
+# Non-redistributable commercial / fan-art / binary font & character reference assets
+public/fonts/
+assets/
+public/illustrations/
