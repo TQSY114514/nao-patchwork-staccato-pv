@@ -109,3 +109,13 @@ npx remotion still build BilibiliCover out/bilibili_cover_16x9.png --image-forma
 - **原曲**：とあ (Toa)《ツギハギスタッカート》
 - **翻唱音源**：96猫
 - **代码授权**：本仓库内原创程序代码与脚本采用 [MIT License](LICENSE) 开源。
+
+### 版权与素材说明
+
+- MIT 许可证**仅适用于本仓库中的原创代码与脚本**，不覆盖任何第三方内容。
+- 本仓库**不包含**以下第三方素材，需使用者自行准备并确保拥有合法使用权：
+  - 歌词原文与译文（放入被 git 忽略的 `src/data/lyrics.local.json`，格式见 `lyrics.local.example.json`）；
+  - 原曲 / 翻唱音频；
+  - 动画截图与视频片段（`public/clips/`）、角色立绘与字体（`assets/`、`public/fonts/` 等）。
+- 歌词、音乐及《Charlotte》相关角色与画面的版权归各自权利人所有。
+- 本项目为非商业的粉丝二次创作示例；如权利人认为有不妥之处，请联系仓库所有者，将配合处理。
