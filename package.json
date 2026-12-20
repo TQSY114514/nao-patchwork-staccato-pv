@@ -4,6 +4,11 @@
   "private": true,
   "description": "友利奈绪 × 拼凑的断音（ツギハギスタッカート）Remotion 1080p60 Narrative Kinetic Lyric PV",
   "scripts": {
+    "ensure-lyrics": "node scripts/ensure_lyrics.mjs",
+    "prestudio": "npm run ensure-lyrics",
+    "prebuild": "npm run ensure-lyrics",
+    "pretest": "npm run ensure-lyrics",
+    "prerender": "npm run ensure-lyrics",
     "studio": "remotion studio src/index.ts",
     "build": "tsc --noEmit",
     "test": "vitest run",

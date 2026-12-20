@@ -24,7 +24,7 @@
     - `WordbookFlipMG`：`preserve-3d` 双面 3D 翻页英语单词本（含背面反透与书脊折光投影）；
     - `RotatingTypeCorridorMG`：多层逆向旋转深空几何排版走廊。
 - **逐音节歌词系统 & DV 取景器 HUD**：
-  - `src/data/lyrics.ts` 精确到帧的日文音节时间戳 + 中文双语译文；
+  - `src/data/lyrics.ts` 精确到帧的音节时间戳与样式；**歌词文本（日文 / 中文译文）不随仓库分发**，需自行在被 git 忽略的 `src/data/lyrics.local.json` 中提供（格式见 `lyrics.local.example.json`，缺失时 `npm run` 脚本会自动用占位文本生成）；
   - `KineticLyrics.tsx` 与 `BackdropLyrics.tsx` 支持自动深浅背景字色反差切换、双静音断点清理与背景/前景协作；
   - `BilibiliCover.tsx`：内置 `1920×1080` `<Still>` 封面排版合成。
 

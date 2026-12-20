@@ -24,3 +24,6 @@ scripts/whisper_raw.json
 public/fonts/
 assets/
 public/illustrations/
+
+# Third-party lyric text (supply locally; copy src/data/lyrics.local.example.json)
+src/data/lyrics.local.json
